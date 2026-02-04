@@ -1,0 +1,9 @@
+REQUIREMENTS FILES
+
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+xgboost
+joblib
